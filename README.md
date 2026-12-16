@@ -115,8 +115,4 @@ Open each notebook in Jupyter Notebook or JupyterLab and run the cells from top 
 
 ## Submission checklist
 
-- [x] Three notebooks included.
-- [x] Dataset CSV files included.
-- [x] `requirements.txt` included.
-- [x] Graph PNG files exported from the notebook's saved outputs and included under `graphs/`.
-- [x] README includes methods, recorded metrics, interpretations/context, and dataset sources.
+
